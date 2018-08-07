@@ -2,5 +2,4 @@ Welcome to the wiki for the Front-End of HackRU!
 
 ## TL;DR
 
-This is the front-end it was made with [React](https://reactjs.org/).  We started adding [Redux](https://redux.js.org/) for reasons, and there's a bunch of other stuff too.  Look at the [Installation Guide](#Installation-Guide-And-Demo), [Contribution Guide](./CONTRIBUTING.md), and [Road to Redux](./ROAD_TO_REDUX.md). 
-Yahh, Yerr, Yeet, etc.
+This is the front-end of hackru.org. It was made with [React](https://reactjs.org/).  We started adding [Redux](https://redux.js.org/) for reasons, and there's a bunch of other stuff too.  If interested in contributing or using a fork of this front-end for your own purposes, please look at the [Installation Guide](https://github.com/HackRU/frontend/wiki/Installation-Guide-And-Demo), [Contribution Guide](https://github.com/HackRU/frontend/blob/master/CONTRIBUTING.md), and the [LCS Documentation](https://github.com/HackRU/lcs/wiki).

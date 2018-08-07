@@ -1,4 +1,4 @@
-Welcome to the wiki for the Front-End of HackRU!
+Welcome to the wiki for the front-end of HackRU!
 
 ## TL;DR
 

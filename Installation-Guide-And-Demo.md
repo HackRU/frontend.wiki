@@ -1,1 +1,12 @@
-lorem ipsum yak yak yak
+## Demo Link
+
+There's always hackru.org, but that may or may not be up.  
+You can also try checking http://hackru-frontend.s3-website-us-west-2.amazonaws.com/dashboard.html, which is a test deploy.
+
+## Installing our version
+
+1.  After cloning in and [setting up a feature branch](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow), get `nvm` in your computer.  Use something like `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.11/install.sh | bash`.  Don't forget to source your `.bashrc` afterwards.
+2.  `nvm install 10` to get a new release of Node.  Double check with `node -v`.  Then install all the dependencies listed in `package.json` using `npm install`.
+3.  If planning to deploy to S3, you will need `aws` to run deploy scripts properly. To install, please only use `sudo pip install awscli`.
+3.  You should have a `.env` in the project root and a `config_resume.js` somewhere in `src`. These are purposely listed in the `.gitignore`, and you'll have to acquire them separately.
+4.  Check things out by starting the server: `npm start`.  If our instance of LCS is up, you will be able to create a new user and play around.  There is also a deploy script in the root directory: `s3-upload.sh`.  Run it and check 

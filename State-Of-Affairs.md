@@ -8,9 +8,27 @@ Most of our responsibilities fell under putting out fires, code restructure, int
 This page serves to elaborate on the "how we got here" aspect of the front-end, and I hope that it can provide some perspective for the next Project Lead and anyone else who wants to work on a front-end for [LCS](https://github.com/HackRU/lcs).  For now, we appreciate your feedback.  Every week we work on [issues](https://github.com/HackRU/frontend/issues), most of them cosmetic.  Feel free to open new issues if you have any constructive feedback. (something other than "this website is 💩" please!) 
 
 ## Previously On HackRU...
-So if we wanted to give the UI better design, why didn't we start with making design documents and planning a new layout?  
+So why didn't we start from the design perspective?
 
-Let us rewind to late April, immediately after HackRU Spring 2018:
+Let us first rewind to late December/early January 2018.  At this time, the people working on the front-end were in a very difficult spot.  Many of the teams were short on available coders, leaving less manpower for a static number of ongoing projects.  What didn't help was the fact that the RND team was also busied with a separate deadline for a separate event. (which ended up serving as the LCS test battle-ground, so to speak)  
+
+The result of all this was that much of the React written for the front-end ended up being written by people who were not experts in React or in JavaScript in general. However, everything still worked smoothly, so to speak: 
+![oldhackru](https://user-images.githubusercontent.com/14167519/43817207-3d08e914-9aa6-11e8-9fca-ac3e7640ca85.PNG)
+
+Let us fast forward to immediately after HackRU Spring 2018 in April.  At this stage, the front-end was functional and pretty responsive.  It was also theme-consistent, which was nice.  But behind this part of the website was a literal code monster, which you can view [here](https://github.com/HackRU/frontend/blob/master/src/not_in_use/UserForm_o.js).  This file, which according to Github, has over 1000 lines, was the result of many injections and code folds.  
+
+After researching and discussing many of these issues with previous code owners, most of the underlying problems came from:
+* Unorganized code 
+* An inadequate understanding of React
+* MLH Logins
+* CSS idiosyncrasies, especially w.r.t. window sizing
+* Lack of style discipline
+
+Fast forward to the last week of June 2018.  With the August 4/August 5 live-date, I had 5.5 weeks to work with.  The team would be on-boarded in a week, so that left them 4.5 weeks.  We put together a laundry list of things that we absolutely, absolutely, had to do, and another list of things that we absolutely have to do.
+
+AAHTD:
+ * Refactor the code to have a structure where the components weren't responsible for state manipulation or logic - e.g. incorporate Redux
+ * Get rid of 
 
 
 
@@ -18,3 +36,12 @@ Let us rewind to late April, immediately after HackRU Spring 2018:
 The first item that was tackled was understanding the existing code base.  Obviously
 
 ## What Needs To Happen
+
+
+## Final Note
+If you think the problems discussed above are rare occurrences or symptoms of some disease of inexperience or lesser skill, think again.  These kinds of situations with "we can only do what we can do" strategies happen all the time.  You could even ask my [dad](https://www.linkedin.com/in/emmanuel-ablaza/).
+
+Here's to never seeing *this* again:
+
+
+![ungodlycodebase](https://user-images.githubusercontent.com/14167519/43817344-eaab4404-9aa6-11e8-9e0b-34053cf02511.PNG)

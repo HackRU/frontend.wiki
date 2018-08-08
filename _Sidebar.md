@@ -6,6 +6,7 @@
 
 **Project Info**
  - [Description](Description)
+ - [State of Affairs](State-Of-Affairs)
 
 **Project Structure**
 

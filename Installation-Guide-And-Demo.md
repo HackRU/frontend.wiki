@@ -1,6 +1,6 @@
 ## Demo Link
 
-There's always hackru.org, but that may or may not be up.  
+There's always https://hackru.org, but that may or may not be up.  
 You can also try checking http://hackru-frontend.s3-website-us-west-2.amazonaws.com/dashboard.html, which is a test deploy.
 
 ## Installing our version

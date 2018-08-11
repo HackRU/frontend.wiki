@@ -12,6 +12,6 @@
 
 **Project Notes**
  - [TO-DO List](To-Do-List)
- - [Literature Resources](Literature-Resources)
+ - [Resources](Resources)
  - [Don't Panic](Dont-Panic)
 

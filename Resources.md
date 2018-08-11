@@ -43,6 +43,7 @@ If you don't read those, you may easily run into issues.
 
 ### Testing and CI: 
 -  [Continuous Integration Essentials](https://codeship.com/continuous-integration-essentials)
+-  [Getting Started with TravisCI](https://www.raywenderlich.com/1618-travis-ci-tutorial-getting-started)
 -  [Getting Started with Jest](https://jestjs.io/docs/en/getting-started)
 
 ### Version Control on Git:

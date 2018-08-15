@@ -10,25 +10,34 @@ This page serves to elaborate on the "how we got here" aspect of the front-end, 
 ## Previously On HackRU...
 So why didn't we start from the design perspective?
 
-Let us first rewind to late December/early January 2018.  At this time, the people working on the front-end were in a very difficult spot.  Many of the teams were short on available coders, leaving less manpower for a static number of ongoing projects.  What didn't help was the fact that the RND team was also busied with a separate deadline for a separate event. (which ended up serving as the LCS test battle-ground, so to speak)  
+Let us first rewind to late December/early January 2018.  At this time, the people working on the front-end were in a very difficult spot.  Many of the teams were short on available coders, leaving less manpower for a steady number of ongoing projects.  What didn't help was the fact that the RND team was also busied with a separate deadline for a separate event. (which ended up serving as the LCS test battle-ground, so to speak)  
 
 The result of all this was that much of the React written for the front-end ended up being written by people who were not experts in React or in JavaScript in general. However, everything still worked smoothly, so to speak: 
 ![oldhackru](https://user-images.githubusercontent.com/14167519/43817207-3d08e914-9aa6-11e8-9fca-ac3e7640ca85.PNG)
 
 Let us fast forward to immediately after HackRU Spring 2018 in April.  At this stage, the front-end was functional and pretty responsive.  It was also theme-consistent, which was nice.  But behind this part of the website was a literal code monster, which you can view [here](https://github.com/HackRU/frontend/blob/master/src/not_in_use/UserForm_o.js).  This file, which according to Github, has over 1000 lines, was the result of many injections and code folds.  
 
+### Is this blame?
+
+Absolutely not.  This problem occurs even in single-developer side projects.  When deadlines strike and resources are choked, the decision falls between hacking together a deliverable or not delivering at all.  In an actual company we'd be tackling this at a higher level by negotiating better deadlines and implementing a scheme such as PR<sup>2</sup> or TDD.  In my limited view, to expect such out of an undergraduate-level team of volunteers seems like a mismanagement of expectations.
+
+## Managing Technical Debt
 After researching and discussing many of these issues with previous code owners, most of the underlying problems came from:
 * Unorganized code 
 * An inadequate understanding of React
-* MLH Logins
-* CSS idiosyncrasies, especially w.r.t. window sizing
+* MLH Logins (a whole separate issue)
 * Lack of style discipline
+
+A more succinct way to describe the state of affairs was essentially *technical debt* - in exchange for a quick and functional deliverable, a large load of work was deferred to those who would take over at a later time.
 
 Fast forward to the last week of June 2018.  With the August 4/August 5 live-date, I had 5.5 weeks to work with.  The team would be on-boarded in a week, so that left them 4.5 weeks.  We put together a laundry list of things that we absolutely, absolutely, had to do, and another list of things that we absolutely have to do.
 
-AAHTD:
- * Refactor the code to have a structure where the components weren't responsible for state manipulation or logic - e.g. incorporate Redux
- * Get rid of 
+Absolutely Had To Do:
+ * Understand just what was going on and what each component's responsibilities were
+ * Refactor the code to have a structure where the components weren't responsible for state manipulation or logic - e.g. incorporate Redux so that the UX and the state could be tackled separately
+ * Get rid of using MLH Logins, since there was no apparent secure way to transfer MLH tokens to users after login
+ * 
+ * Fix any issues that would be raised during the development process 
 
 
 

@@ -1,7 +1,7 @@
 
 
 ## Shortcomings and Concerns
-We are well-aware of several cosmetic and functional issues with the current state of the front-end.  We are sorry that the UX is not the best that it _could have been_; throughout this project our team has expressed a desire to completely redesign the front-end to have UI components that are more clear, clean, and concise.  However, the primary duties I defined when we first signed onto this project for Fall 2018 did not include implementing new features and improving the existing design.
+We are well-aware of several cosmetic and functional issues with the current state of the front-end.  We are sorry that the UX is not the best that it _could have been_; throughout this project our team has expressed a desire to completely redesign the front-end to have UI components that are more clear, clean, and concise.  However, the primary duties I defined when we first signed onto this project for Fall 2018 did not include implementing new features and improving the existing design.  I take full responsibility for this decision, and I elaborate on the process here.
 
 Most of our responsibilities fell under putting out fires, code restructure, integrating the Fall 2018 designs, and then implementing any immediately needed changes to the current design.  We aim to pass on the torch of establishing a better design and style to the Spring 2019 team, in which I personally have high hopes.  With the support of a more manageable code base, continuous integration with testing, and accessible documentation, the expectations for next semester will be higher.  To this end, I believe we were successful in digging front-end out of its technical debt.
 

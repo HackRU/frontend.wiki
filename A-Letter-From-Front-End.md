@@ -12,9 +12,9 @@ This page serves to elaborate on the "how we got here" aspect of the front-end, 
 ## Previously On HackRU...
 So why didn't we start from the design perspective?
 
-Let us first rewind to late December/early January 2018.  At this time, the people working on the front-end were in a very difficult spot.  Many of the teams were short on available coders, leaving less manpower for a steady number of ongoing projects.  What didn't help was the fact that the RND team was also busied with a separate deadline for a separate event. (which ended up serving as the LCS test battle-ground, so to speak)  
+Let us first rewind to late December/early January 2018.  At the time, the people working on the front-end were in a very difficult spot.  Many of the teams were short on available coders, leaving less manpower for a steady number of ongoing projects.  The RND team was also busied with a separate event, which came with its own issues and deadlines. (The upside was that the event became a valued test battle-ground for many of RND's projects.)  
 
-The result of all this was that much of the React written for the front-end ended up being written by people who were not experts in React or in JavaScript with the added factor of outside delays. However, once it was put together, everything still worked smoothly, so to speak: 
+The relevant result: much of the React ended up being written in a rush by people who hadn't accumulated enough familiarity with React or JavaScript to do so cleanly. However, once it was put together, everything still worked smoothly, so to speak: 
 ![oldhackru](https://user-images.githubusercontent.com/14167519/43817207-3d08e914-9aa6-11e8-9fca-ac3e7640ca85.PNG)
 
 Let us fast forward to immediately after HackRU Spring 2018 in April.  At this stage, the front-end was functional and pretty responsive.  It was also theme-consistent, which was nice.  But behind this part of the website was a literal code monster, which you can view [here](https://github.com/HackRU/frontend/blob/master/src/not_in_use/UserForm_o.js).  This file, which according to Github, has over 1000 lines, was the result of many injections and code folds.  
@@ -24,21 +24,21 @@ Let us fast forward to immediately after HackRU Spring 2018 in April.  At this s
 Absolutely not.  This problem occurs even in single-developer side projects.  When deadlines strike and resources are choked, the decision falls between hacking together a deliverable or not delivering at all.  In an actual company we'd be tackling this at a higher level by negotiating better deadlines and implementing a scheme such as PR<sup>2</sup> or TDD.  In my limited view, to expect such out of an undergraduate-level team of volunteers seems like a mismanagement of expectations.
 
 ## Managing Technical Debt
-After researching and discussing many of these issues with previous code owners, most of the underlying problems came from:
+After researching and discussing many of the existing issues with the previous code writers, we classified the problems:
 * Unorganized code 
+* No evident design documentation (we found a style guide later)
 * An inadequate understanding of React
 * MLH Logins (a whole separate issue)
 * Lack of style discipline
 
-A more succinct way to describe the state of affairs was essentially *technical debt* - in exchange for a quick and functional deliverable, a large load of work was deferred to those who would take over at a later time.
+A more succinct way to describe the state of affairs was essentially *technical debt* - in exchange for a quick and functional deliverable for a looming deadline, a large load of brain-work was deferred to those who would take over at a later time.  
 
-Fast forward to the last week of June 2018.  With the August 4/August 5 live-date, I had 5.5 weeks to work with.  The team would be on-boarded in a week, so that left them 4.5 weeks.  We put together a laundry list of things that we absolutely, absolutely, had to do, and another list of things that we absolutely had to do, but later.  _In my decisions, I took a gamble to completely replicate the behavior of the first iteration from Spring 2018 over redesigning from scratch._  This cut out plenty of menial tasks like grunt CSS or HTML/JSX generation from scratch and focused the team's efforts on the JavaScript. 
+Fast forward to the last week of June 2018.  With the August 4/August 5 live-date, I had 5.5 weeks to work with.  The team would be on-boarded in a week, so that left them 4.5 weeks.  We put together a laundry list of things that we absolutely, absolutely, had to do, and another list of things that we absolutely had to do, but later.  _In my decisions, I took a gamble to completely replicate the behavior of the first iteration from Spring 2018 over redesigning from scratch._  This cut out plenty of menial tasks like grunt CSS or HTML/JSX generation from scratch and focused the team's efforts on the JS. 
 
 Absolutely Had To Do:
  * Understand just what was going on and what each component's responsibilities were
- * Refactor the code to have a structure where the components weren't responsible for state manipulation or logic - e.g. incorporate Redux so that the UX and the state could be tackled separately
+ * Refactor the code to have a structure where the components weren't responsible for state manipulation or logic - e.g. incorporate Redux so that the UX and the state could be worked on separately
  * Get rid of using MLH Logins, since there was no apparent secure way to transfer MLH tokens to users after login
- * 
  * Fix any issues that would be raised during the development process 
 
 Absolutely Had To Do Later

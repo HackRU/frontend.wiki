@@ -14,7 +14,7 @@ So why didn't we start from the design perspective?
 
 Let us first rewind to late December/early January 2018.  At this time, the people working on the front-end were in a very difficult spot.  Many of the teams were short on available coders, leaving less manpower for a steady number of ongoing projects.  What didn't help was the fact that the RND team was also busied with a separate deadline for a separate event. (which ended up serving as the LCS test battle-ground, so to speak)  
 
-The result of all this was that much of the React written for the front-end ended up being written by people who were not experts in React or in JavaScript in general. However, everything still worked smoothly, so to speak: 
+The result of all this was that much of the React written for the front-end ended up being written by people who were not experts in React or in JavaScript with the added factor of outside delays. However, once it was put together, everything still worked smoothly, so to speak: 
 ![oldhackru](https://user-images.githubusercontent.com/14167519/43817207-3d08e914-9aa6-11e8-9fca-ac3e7640ca85.PNG)
 
 Let us fast forward to immediately after HackRU Spring 2018 in April.  At this stage, the front-end was functional and pretty responsive.  It was also theme-consistent, which was nice.  But behind this part of the website was a literal code monster, which you can view [here](https://github.com/HackRU/frontend/blob/master/src/not_in_use/UserForm_o.js).  This file, which according to Github, has over 1000 lines, was the result of many injections and code folds.  

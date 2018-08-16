@@ -30,7 +30,7 @@ After researching and discussing many of these issues with previous code owners,
 
 A more succinct way to describe the state of affairs was essentially *technical debt* - in exchange for a quick and functional deliverable, a large load of work was deferred to those who would take over at a later time.
 
-Fast forward to the last week of June 2018.  With the August 4/August 5 live-date, I had 5.5 weeks to work with.  The team would be on-boarded in a week, so that left them 4.5 weeks.  We put together a laundry list of things that we absolutely, absolutely, had to do, and another list of things that we absolutely have to do.
+Fast forward to the last week of June 2018.  With the August 4/August 5 live-date, I had 5.5 weeks to work with.  The team would be on-boarded in a week, so that left them 4.5 weeks.  We put together a laundry list of things that we absolutely, absolutely, had to do, and another list of things that we absolutely had to do, but later.  _In my decisions, I took a gamble to completely replicate the behavior of the first iteration from Spring 2018 over redesigning from scratch._  This cut out plenty of menial tasks like grunt CSS or HTML/JSX generation from scratch and focused the team's efforts on the JavaScript. 
 
 Absolutely Had To Do:
  * Understand just what was going on and what each component's responsibilities were
@@ -39,12 +39,18 @@ Absolutely Had To Do:
  * 
  * Fix any issues that would be raised during the development process 
 
+Absolutely Had To Do Later
 
 
 ## What We Accomplished
-The first item that was tackled was understanding the existing code base.  Obviously
+1.  Understanding the code base - in my opinion this is the brunt of the refactoring process.  Perhaps we could extract a general desire of what needs
 
 ## What Needs To Happen
+
+
+1. Front-end should not be doing MND things.  This needs to stop in order to allow progress.  The team's responsibilities already include implementation, maintenance, testing, and integration.  If important design aspects such as _expected UI flow, color schema, making wireframes, collecting user feedback, tweaking CSS, etc_ are going to be bounced in front-end's direction anyway, then RND may as well absorb the design process away from MND.  The whole premise of having these two teams working independently is *not* use one team as a staging platform to raise tasks to the other, as this is unfeasible.  We strongly agree that the Dashboard needs redesign, and we believe that process should start while the current team works on this Fall's iteration, so that next semester's team has a design to follow when they are implementing.  We also raise the possibility that front-end may well recruit designers in order to jump-start this process.
+
+2. Code needs to be refactored (again!), but this time for the purpose of better practice, such as the isolation of responsibilities or avoiding non-deterministic behavior.  This also makes the code much easier to test.  We also want the Flux pattern to be properly implemented - containers should handle connections to the redux store, and components should simply render the necessary JSX.
 
 
 ## Final Note

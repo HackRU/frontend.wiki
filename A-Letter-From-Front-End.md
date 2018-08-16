@@ -31,7 +31,7 @@ After researching and discussing many of the existing issues with the previous c
 * MLH Logins (a whole separate issue)
 * Lack of style discipline
 
-A more succinct way to describe the state of affairs was essentially *technical debt* - in exchange for a quick and functional deliverable for a looming deadline, a large load of brain-work was deferred to those who would take over at a later time.  
+In other words, we were in **technical debt** - in exchange for a quick and functional deliverable for a looming deadline, a large load of brain-work was deferred to those who would take over at a later time.  
 
 Fast forward to the last week of June 2018.  With the August 4/August 5 live-date, I had 5.5 weeks to work with.  The team would be on-boarded in a week, so that left them 4.5 weeks.  We put together a laundry list of things that we absolutely, absolutely, had to do, and another list of things that we absolutely had to do, but later.  _In my decisions, I took a gamble to completely replicate the behavior of the first iteration from Spring 2018 over redesigning from scratch._  This cut out plenty of menial tasks like grunt CSS or HTML/JSX generation from scratch and focused the team's efforts on the JS. 
 

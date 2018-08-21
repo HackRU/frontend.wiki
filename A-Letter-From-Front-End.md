@@ -26,11 +26,13 @@ The relevant result: much of the React ended up being written in a rush by peopl
 
 Had there been more people available for a dedicated front-end team then, at this point there would have been a post-mortem redesign and immediate refactoring effort.  But there were not enough people to do this, so this effort did not happen. 
 
-Let us fast forward to immediately after HackRU Spring 2018 in April.  At this stage, the front-end was functional and pretty responsive.  It was also theme-consistent, which was nice.  But behind this part of the website was a literal code monster, which you can view [here](https://github.com/HackRU/frontend/blob/master/src/not_in_use/UserForm_o.js).  This file, which according to Github, has over 1000 lines, was the result of many injections and code folds.  
+Let us fast forward to immediately after HackRU Spring 2018 in April.  At this stage, the front-end was functional and pretty responsive.  It was also theme-consistent, which was nice.  But behind this part of the website was a literal code monster, which you can view [here](https://github.com/HackRU/frontend/blob/master/src/not_in_use/UserForm_o.js).  This file, which according to Github, has over 1000 lines, was the result of many injections and code folds.  However, this file was just an example of many examples of problematic or otherwise sloppy code.  
 
 ### Is this blame?
 
 Absolutely not.  This problem occurs even in single-developer side projects.  When deadlines strike and resources are choked, the decision falls between hacking together a deliverable or not delivering at all.  In an actual company we'd be tackling this at a higher level by negotiating better deadlines and implementing a scheme such as PR<sup>2</sup> or TDD.  In my limited view, to expect such out of an undergraduate-level team of volunteers seems like a mismanagement of expectations.
+![image](https://user-images.githubusercontent.com/14167519/44381706-845ab700-a4df-11e8-9ffd-fbbc21a989d4.png)
+
 
 ## Managing The Debt
 After researching and discussing many of the existing issues with the previous code writers, we identified the problems:
@@ -42,7 +44,11 @@ After researching and discussing many of the existing issues with the previous c
 
 In other words, we were in **technical debt** - in exchange for a quick and functional deliverable for a looming deadline, a large load of brain-work was deferred to those who would take over at a later time.  
 
-Fast forward to the last week of June 2018.  With the August 4/August 5 live-date, I had 5.5 weeks to work with.  The team would be on-boarded in a week, so that left them 4.5 weeks.  We put together a laundry list of things that we absolutely, absolutely, had to do, and another list of things that we absolutely had to do, but later.  _In my decisions, I took a gamble to completely replicate the behavior of the first iteration from Spring 2018 instead of redesigning from scratch._  This cut out plenty of menial tasks like grunt-writing CSS or HTML/JSX and forcing MND to make a brand new mock-up in a week, and focused the team's efforts on the JS.  By around the 3rd week, MND provided the new design CSS, which was OK'd and integrated in.  The result of their work is what's currently visible on the front-end.
+Fast forward to the last week of June 2018.  With the August 4/August 5 live-date, I had 5.5 weeks to work with.  The team would be on-boarded in a week, so that left them 4.5 weeks.  We put together a laundry list of things that we absolutely, absolutely, had to do, and another list of things that we absolutely had to do, but later.  
+
+_In my decisions, I took a gamble to completely replicate the behavior of the first iteration from Spring 2018 instead of redesigning from scratch._  
+
+This cut out plenty of menial tasks like grunt-writing CSS or HTML/JSX and forcing MND to make a brand new mock-up in a week, and focused the team's efforts on the JS.  By around the 3rd week, MND provided the new design CSS, which was OK'd and integrated in.  The result of their work is what's currently visible on the front-end.
 
 ### Absolutely Had To Do (~5 weeks up to August 5):
  * Understand just what was going on and what each component's responsibilities were

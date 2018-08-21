@@ -9,6 +9,7 @@
  - [A Letter From Front-End](A-Letter-From-Front-End)
 
 **Project Structure**
+-  [Component Tree](Component-Tree)
 
 **Project Notes**
  - [TO-DO List](To-Do-List)

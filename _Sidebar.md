@@ -14,5 +14,6 @@
 **Project Notes**
  - [TO-DO List](To-Do-List)
  - [Resources](Resources)
+ - [Design Requirements](Design-Requirements)
  - [Don't Panic](Dont-Panic)
 

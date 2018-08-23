@@ -45,6 +45,10 @@ If you don't read those, you may easily run into issues.
 -  [Continuous Integration Essentials](https://codeship.com/continuous-integration-essentials)
 -  [Getting Started with TravisCI](https://www.raywenderlich.com/1618-travis-ci-tutorial-getting-started)
 -  [Getting Started with Jest](https://jestjs.io/docs/en/getting-started)
+-  [React-Redux Unit Testing Practices](https://willowtreeapps.com/ideas/best-practices-for-unit-testing-with-a-react-redux-approach) 
 
 ### Version Control on Git:
 -  [Git Cheat Sheet](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet)
+
+### Documenting 
+- [Self-explanatory JSDoc Documentation](http://usejsdoc.org/)

@@ -1,19 +1,30 @@
 ![image](https://user-images.githubusercontent.com/14167519/44381399-28dbf980-a4de-11e8-8209-a58b6f3240f7.png)
 
-## TL;DR
+## The Beginning
 
-An even better TL;DR : <https://www.quora.com/Should-a-front-end-developer-do-design> 
+Several weeks ago, Web Frontend became a proper team within HackRU's RND. 🎊 
+Inheriting the codebase from [a very important previous developer](https://github.com/hemangandhi/), our team set out to accomplish the following tasks: 
+1. Gain a thorough understanding of the code and the technologies used for the front-end at its operating state
+2. Incorporate Redux - this allowed us to manage state, logic, and component rendering separately 
+3. Get rid of using MLH Logins, since there was no apparent secure way to transfer MLH tokens to users after login using LCS
+4. Fix any issues that would be raised during the development process 
+5. Document the code and its reverse-engineered architecture (when no pre-existing documentation was provided)
+6. Start using Travis CI and building tests using Jest and Enzyme 
 
-### Shortcomings and Concerns
-We are well-aware of several cosmetic and design ambiguity issues with the current state of the front-end.  We are sorry that the UX is not the best that it _could have been_; throughout this project our team has expressed a desire to completely redesign the front-end to have UI components that are more clear, clean, and concise.  However, the primary duties I defined when we first signed onto this project for Fall 2018 did not include implementing new features and improving the existing design.  I take full responsibility for this decision, and I elaborate on the reasons here.
+Throughout the front-end dev process, we ran into some complications with regards to design and front-end visuals.  Here's where things went wrong:
 
-### Our Effort Budget
-Most of our responsibilities fell under putting out fires, code restructuring and refactoring, integrating the Fall 2018 CSS, and then maintaining and documenting the current design.  Given the scheduled deadlines, we focused on development instead of rethinking architecture.   In doing so, I believe we were successful in digging front-end out of its technical debt.
+1. We assumed MND was properly equipped to provide the documentation/content we required to make the front-end successful
+2. We did not make a full attempt to understand the MND situation so that we could make the MND-RND interaction more seamless.
+3. With failing above, we did not alert the executives for help/leniency on deadlines, and shipped the result as is.  
+
+
+
+.
 
 ### Next Steps
 We aim to pass on the torch of establishing a better design and structure to the Spring 2019 team, something along the lines of [this plan].  With the support of a more manageable code base, continuous integration with testing, and accessible documentation, the expectations for next semester will be higher. 
  
-This page serves to elaborate on the "how we got here" aspect of the front-end, and I hope that it can provide some perspective for the next Project Lead and anyone else who wants to work on a front-end for [LCS](https://github.com/HackRU/lcs).  For now, we appreciate your feedback.  Every week we work on [issues](https://github.com/HackRU/frontend/issues), most of them cosmetic.  Feel free to open new issues if you have any constructive feedback. (something other than "this website is 💩" please!) 
+I hope that this letter can provide some perspective for the next Project Lead and anyone else who wants to work on a front-end for [LCS](https://github.com/HackRU/lcs).  For now, we appreciate your feedback.  Every week we work on [issues](https://github.com/HackRU/frontend/issues), most of them cosmetic.  Feel free to open new issues if you have any constructive feedback. (something other than "this website is 💩" please!) 
 
 ## Previously On HackRU...
 So why didn't we start from the design perspective?
@@ -48,7 +59,7 @@ Fast forward to the last week of June 2018.  With the August 4/August 5 live-dat
 
 _In my decisions, I took a gamble to completely replicate the behavior of the first iteration from Spring 2018 instead of redesigning from scratch._  
 
-This cut out plenty of menial tasks like grunt-writing CSS or HTML/JSX and forcing MND to make a brand new mock-up in a week, and focused the team's efforts on the JS.  By around the 3rd week, MND provided the new design CSS, which was OK'd and integrated in.  The result of their work is what's currently visible on the front-end.
+This cut out plenty of menial tasks like grunt-writing CSS or HTML/JSX and forcing MND to make a brand new mock-up in a week, and focused the team's efforts on the JS.  By around the 3rd week, MND + RND provided the new design CSS, which was OK'd and integrated in.  The result of their work is what's currently visible on the front-end.
 
 ### Absolutely Had To Do (~5 weeks up to August 5):
  * Understand just what was going on and what each component's responsibilities were
@@ -76,6 +87,8 @@ Finally, MND refused to touch our repository.  This led to the following pattern
 ![poorcosmeticprocess](https://user-images.githubusercontent.com/14167519/44380396-1ad7aa00-a4d9-11e8-8c56-196166cf1b52.jpg)
 
 This is not the point of having independent teams.  If someone has the knowledge to fix a problem, there is nothing preventing them from implementing the fix.  If MND is to design, then they must take ownership of the process and make the thematic/cosmetic choices they need to, without the impression that there are crutches in place.  From a wider perspective, it was imperative for MND and Front-End to have been on the same page from the beginning - but the previous implementation of this was basically leaving all of the visual work to [one person](https://github.com/davidchen).
+
+After having a meeting with the MND director, we found that the responsibilities left to MND were above most of their experience level - in the transition, they were not made 
 
 For this reason, Front-End is looking to expand the team to include an exclusive designer.  This designer will be in charge of working on the website design aspects (including wireframes, visual mock-up, and UX component design) and implementing them via HTML/CSS/minimal amount of JS.  The designer will be Front-End exclusive so that they could work in tandem with the development team and their deadline, thus removing ambiguity and inter-organizational delay.  MND's input on the matter may be limited to thematic selections, such as colors.  More of this is detailed in the [future plan] for Front-End.   
 

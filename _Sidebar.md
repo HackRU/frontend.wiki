@@ -6,7 +6,6 @@
 
 **Project Info**
  - [Description](Description)
- - [A Letter From Front-End](A-Letter-From-Front-End)
  - [Design Requirements](Design-Requirements)
 
 **Project Structure**

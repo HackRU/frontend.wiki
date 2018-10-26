@@ -16,6 +16,5 @@
 - [The Slack components](The-Slack-Events-Feed-Widget)
 
 **Project Notes**
- - [TO-DO List](To-Do-List)
  - [Resources](Resources)
  - [Don't Panic](Dont-Panic)

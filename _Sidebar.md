@@ -13,6 +13,7 @@
 
 **Component Documentation**
 - [The Slack components](The-Slack-Events-Feed-Widget)
+- [The Travel Forms](Travel-Forms)
 
 **Project Notes**
  - [Resources](Resources)

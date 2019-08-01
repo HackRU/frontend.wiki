@@ -1,3 +1,0 @@
-On the hacker dashboard during the event, the #announcements slack channel is mirrored in the Announcements widget. The SlackContainer component makes periodic requests to the [LCS slack endpoint](https://github.com/HackRU/lcs/wiki/LCS-API-Endpoints#dayof-slack) to retrieve all the announcements. Each message is packaged into a stateless SlackMessage component which renders them on the page. 
-
-The SlackContainer itself is wrapped in a ContentSection and rendered as part of the Dashboard component.

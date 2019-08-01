@@ -1,8 +1,3 @@
-
-*I will be updating this section anytime I find something useful*, so think of this less as a "required reading list" and more of a "resource reference."
-But please **do read** the docs on [contributing to this project](https://github.com/HackRU/frontend/blob/master/CONTRIBUTING.md) and [on our transition to Redux](https://github.com/HackRU/frontend/blob/master/ROAD_TO_REDUX.md).
-If you don't read those, you may easily run into issues.
-
 ### JS, CSS, and HTML 
 (Personally I recommend W3Schools over MDN):
 -  [W3Schools HTML5](https://www.w3schools.com/Html/default.asp)

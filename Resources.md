@@ -1,5 +1,4 @@
 ### JS, CSS, and HTML 
-(Personally I recommend W3Schools over MDN):
 -  [W3Schools HTML5](https://www.w3schools.com/Html/default.asp)
 -  [W3Schools JS](https://www.w3schools.com/js/default.asp)
 -  [W3Schools CSS](https://www.w3schools.com/css/default.asp)
@@ -16,15 +15,6 @@
 -  [React Developer Tools](https://github.com/facebook/react-devtools)
 -  [Validating Using PropTypes](https://steemit.com/utopian-io/@jfuenmayor96/validating-the-props-of-your-react-components-with-proptypes)
 
-### Redux:
--  [Pretty Okay Redux Documentation](https://redux.js.org/)
--  [Redux To-Do List Example](https://redux.js.org/basics/example-todo-list)
--  [A Really Great Read on Learning Redux](https://daveceddia.com/how-does-redux-work/)
--  [Why Use Redux](https://hackernoon.com/how-to-redux-with-react-836ed6d85330)
--  [Redux Developer Tools](https://github.com/zalmoxisus/redux-devtools-extension) 
--  [Good Example of Making API Calls in Redux](https://stackoverflow.com/questions/39813984/how-to-fetch-data-through-api-in-redux)
--  [Why Use Action Creators?](https://blog.isquaredsoftware.com/2016/10/idiomatic-redux-why-use-action-creators/?utm_source=hashnode.com)
-
 ### Other Libraries:
 -  [An Overview of NPM, Babel, and Webpack](https://medium.com/front-end-hacking/what-are-npm-yarn-babel-and-webpack-and-how-to-properly-use-them-d835a758f987)
 
@@ -39,11 +29,6 @@
 ### Testing and CI: 
 -  [Continuous Integration Essentials](https://codeship.com/continuous-integration-essentials)
 -  [Getting Started with TravisCI](https://www.raywenderlich.com/1618-travis-ci-tutorial-getting-started)
--  [Getting Started with Jest](https://jestjs.io/docs/en/getting-started)
--  [React-Redux Unit Testing Practices](https://willowtreeapps.com/ideas/best-practices-for-unit-testing-with-a-react-redux-approach) 
 
 ### Version Control on Git:
 -  [Git Cheat Sheet](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet)
-
-### Documenting 
-- [Self-explanatory JSDoc Documentation](http://usejsdoc.org/)
